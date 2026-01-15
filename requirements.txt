@@ -1,0 +1,1 @@
+tf-nightly opencv-python numpy
